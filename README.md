@@ -11,6 +11,7 @@ Notebook adapted and built on from "The N.P. and G.H.P. formalisms."  Alfonso Ga
 Author: Andrew Spiers
 andrewsp33@hotmail.com
 https://github.com/DrAndrewSpiers
+https://doi.org/10.5281/zenodo.24751131
 Department of Mathematical Sciences, University of Nottingham.
 18/01/2024
 Teukolsky-equation-source-decomposer.nb provides an example for decomposing the source of the Teukolsky equation using the half-Held formalism.
@@ -22,7 +23,7 @@ Notebooks created in Mathematica 13.2
 
 ####  Citation guide
 
-If you use this notebook for research please cite the accompanying paper:
+If you use this notebook for research, please cite it (https://doi.org/10.5281/zenodo.24751131) and the accompanying paper:
 
 Title: Efficiently Separating the Source of the Teukolsky Equation
 Authors: Andrew Spiers
